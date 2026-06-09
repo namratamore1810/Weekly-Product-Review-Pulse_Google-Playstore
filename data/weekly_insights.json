@@ -1,0 +1,16 @@
+[
+    {
+        "theme": "Poor Performance and Unreliable Execution",
+        "quotes": [
+            "Disappointed with the order execution speed",
+            "Charts are sometimes inaccurate and unreliable"
+        ],
+        "actionable_ideas": [
+            "Optimize the order execution process to reduce latency and slippage",
+            "Improve the accuracy and reliability of chart prices and buy/sell prices",
+            "Conduct thorough testing and quality assurance to identify and fix bugs"
+        ],
+        "cluster_id": 0,
+        "review_count": 7
+    }
+]
